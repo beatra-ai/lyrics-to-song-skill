@@ -14,7 +14,7 @@
 | **できること** | 完成した歌詞、下書き、断片的なフレーズ、またはフックを構成し、Sunoカスタム歌詞で試聴できる曲に仕上げます。 |
 | **モデル** | Suno 6、MiniMax Music 3.0 |
 | **動作要件** | Python 3.10 以上と、`SKILL.md` を読み込めるエージェント |
-| **費用** | インストールは無料。生成のたびに Beatra アカウントのクレジットを消費しますが、課金されるのは、その生成を明示的に依頼したとき、または確認カードを承認したときだけです。 |
+| **費用** | インストールは無料。新規 Beatra アカウントには有効期限なしの初期クレジット 600 が付与されます（カード登録不要）。自動更新なしの買い切り制：Starter $9.90（17,000 クレジット・30 日間）または有効期限なしの追加パック $5（7,500 クレジット）から。課金は、その生成を明示的に依頼したとき、または価格カードを承認したときのみ実行されます。 |
 | **対応エージェント** | Claude Code、Cursor、Codex、Windsurf、Cline、OpenClaw |
 
 <p align="center"><img src="assets/cover.webp" width="800" alt="古いアパートから引っ越す歌「Taking the Light With Me」のカバーアート。日の差す空き部屋にテープで閉じた箱が 1 つ。Beatra AI で生成。"></p>
@@ -30,6 +30,12 @@
 このスキルは `lyrics-to-song` としても知られています（インストール名：`suno-lyrics-to-song`）。
 
 ## インストール
+
+Beatra のリモート MCP サーバーに直接接続する場合（標準 MCP OAuth によるブラウザサインイン、または SSH／コンテナ向けの[デバイス認証](https://docs.beatra.ai/ja/docs/agent-connect?utm_source=github&utm_medium=flagship&utm_campaign=lyrics-to-song-skill)）：
+
+```bash
+claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
+```
 
 [`skills`](https://skills.sh) CLI を使う場合：
 
